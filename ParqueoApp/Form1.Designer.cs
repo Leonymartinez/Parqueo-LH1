@@ -33,6 +33,8 @@
             btnRegistros = new Button();
             btnClientes = new Button();
             btnEspacios = new Button();
+            panel1 = new Panel();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // lblTitulo
@@ -50,7 +52,7 @@
             // btnVehiculos
             // 
             btnVehiculos.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnVehiculos.Location = new Point(245, 127);
+            btnVehiculos.Location = new Point(38, 134);
             btnVehiculos.Name = "btnVehiculos";
             btnVehiculos.Size = new Size(130, 40);
             btnVehiculos.TabIndex = 1;
@@ -61,7 +63,7 @@
             // btnRegistros
             // 
             btnRegistros.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnRegistros.Location = new Point(461, 123);
+            btnRegistros.Location = new Point(254, 134);
             btnRegistros.Name = "btnRegistros";
             btnRegistros.Size = new Size(130, 40);
             btnRegistros.TabIndex = 2;
@@ -91,6 +93,16 @@
             btnEspacios.UseVisualStyleBackColor = true;
             btnEspacios.Click += btnEspacios_Click;
             // 
+            // panel1
+            // 
+            panel1.BackColor = SystemColors.ControlDarkDark;
+            panel1.Controls.Add(btnVehiculos);
+            panel1.Controls.Add(btnRegistros);
+            panel1.Location = new Point(207, 12);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(445, 288);
+            panel1.TabIndex = 5;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -98,12 +110,12 @@
             ClientSize = new Size(800, 450);
             Controls.Add(btnEspacios);
             Controls.Add(btnClientes);
-            Controls.Add(btnRegistros);
-            Controls.Add(btnVehiculos);
             Controls.Add(lblTitulo);
+            Controls.Add(panel1);
             Name = "Form1";
             Text = "Sistema de Gestión de Parqueo";
             Load += Form1_Load;
+            panel1.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -115,5 +127,6 @@
         private Button btnRegistros;
         private Button btnClientes;
         private Button btnEspacios;
+        private Panel panel1;
     }
 }
