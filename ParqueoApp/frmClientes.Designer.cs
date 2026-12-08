@@ -161,7 +161,7 @@
             dgvClientes.Name = "dgvClientes";
             dgvClientes.ReadOnly = true;
             dgvClientes.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvClientes.Size = new Size(524, 233);
+            dgvClientes.Size = new Size(468, 227);
             dgvClientes.TabIndex = 12;
             dgvClientes.CellClick += dgvClientes_CellClick;
             // 
@@ -198,6 +198,7 @@
             Controls.Add(panel1);
             Name = "frmClientes";
             Text = "frmClientes";
+            Load += frmClientes_Load;
             ((System.ComponentModel.ISupportInitialize)dgvClientes).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();

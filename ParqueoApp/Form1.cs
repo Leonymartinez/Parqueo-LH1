@@ -23,5 +23,17 @@ namespace ParqueoApp
             frmVehiculos formulario = new frmVehiculos();
             formulario.ShowDialog();
         }
+
+        private void btnRegistros_Click(object sender, EventArgs e)
+        {
+            FrmRegistros formulario = new FrmRegistros();
+            formulario.ShowDialog();
+        }
+
+        private void btnEspacios_Click(object sender, EventArgs e)
+        {
+            FrmEspacios formulario = new FrmEspacios();
+            formulario.ShowDialog();
+        }
     }
 }

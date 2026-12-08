@@ -67,6 +67,7 @@
             btnRegistros.TabIndex = 2;
             btnRegistros.Text = "Registros";
             btnRegistros.UseVisualStyleBackColor = true;
+            btnRegistros.Click += btnRegistros_Click;
             // 
             // btnClientes
             // 
@@ -88,6 +89,7 @@
             btnEspacios.TabIndex = 4;
             btnEspacios.Text = "Espacios";
             btnEspacios.UseVisualStyleBackColor = true;
+            btnEspacios.Click += btnEspacios_Click;
             // 
             // Form1
             // 
