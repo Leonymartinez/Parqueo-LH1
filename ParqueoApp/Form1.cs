@@ -11,5 +11,11 @@ namespace ParqueoApp
         {
 
         }
+
+        private void btnClientes_Click(object sender, EventArgs e)
+        {
+            frmClientes formulario = new frmClientes();
+            formulario.ShowDialog();
+        }
     }
 }
