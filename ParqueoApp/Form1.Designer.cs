@@ -56,6 +56,7 @@
             btnVehiculos.TabIndex = 1;
             btnVehiculos.Text = "Vehiculos";
             btnVehiculos.UseVisualStyleBackColor = true;
+            btnVehiculos.Click += btnVehiculos_Click;
             // 
             // btnRegistros
             // 
