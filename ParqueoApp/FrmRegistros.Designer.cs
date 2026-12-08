@@ -38,6 +38,7 @@
             btnRegistrarSalida = new Button();
             txrBuscar = new TextBox();
             dgvRegistros = new DataGridView();
+            panel1 = new Panel();
             ((System.ComponentModel.ISupportInitialize)dgvRegistros).BeginInit();
             SuspendLayout();
             // 
@@ -135,6 +136,14 @@
             dgvRegistros.Size = new Size(446, 232);
             dgvRegistros.TabIndex = 9;
             // 
+            // panel1
+            // 
+            panel1.BackColor = SystemColors.ActiveCaption;
+            panel1.Location = new Point(79, 37);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(718, 279);
+            panel1.TabIndex = 10;
+            // 
             // FrmRegistros
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -150,6 +159,7 @@
             Controls.Add(lblBuscar);
             Controls.Add(lblEspacio);
             Controls.Add(lblVehiculo);
+            Controls.Add(panel1);
             Name = "FrmRegistros";
             Text = "FrmRegistros";
             Load += FrmRegistros_Load;
@@ -170,5 +180,6 @@
         private Button btnRegistrarSalida;
         private TextBox txrBuscar;
         private DataGridView dgvRegistros;
+        private Panel panel1;
     }
 }

@@ -47,6 +47,7 @@
             cboTipo = new ComboBox();
             lblTipoVehiculo = new Label();
             lblCliente = new Label();
+            panel1 = new Panel();
             ((System.ComponentModel.ISupportInitialize)dgvVehiculos).BeginInit();
             ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
             SuspendLayout();
@@ -205,6 +206,14 @@
             lblCliente.TabIndex = 16;
             lblCliente.Text = "Cliente";
             // 
+            // panel1
+            // 
+            panel1.BackColor = SystemColors.ActiveCaption;
+            panel1.Location = new Point(44, 2);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(752, 295);
+            panel1.TabIndex = 17;
+            // 
             // frmVehiculos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -227,6 +236,7 @@
             Controls.Add(lblMarca);
             Controls.Add(lblColor);
             Controls.Add(lblPlaca);
+            Controls.Add(panel1);
             Name = "frmVehiculos";
             Text = "frmVehiculos";
             Load += frmVehiculos_Load;
@@ -256,5 +266,6 @@
         private ComboBox cboTipo;
         private Label lblCliente;
         private Label lblTipoVehiculo;
+        private Panel panel1;
     }
 }
